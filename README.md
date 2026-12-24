@@ -2,12 +2,12 @@
 
 Support page, privacy policy and terms of use for the Verse Halo app, a scrollable feed of King James Bible verses for iPhone and Android.
 
-Live site: https://versehalo.github.io/versehalo/
+Live site: https://versehalo.com/
 
-- [Support](https://versehalo.github.io/versehalo/)
-- [Privacy Policy](https://versehalo.github.io/versehalo/privacy.html)
-- [Terms of Use](https://versehalo.github.io/versehalo/terms.html)
+- [Support](https://versehalo.com/)
+- [Privacy Policy](https://versehalo.com/privacy.html)
+- [Terms of Use](https://versehalo.com/terms.html)
 
-Questions: versehalo.support@proton.me
+Questions: support@versehalo.com
 
 © 2026 V Halo.ai LLC
